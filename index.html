@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Invitación – Joel Colli 18</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Bebas+Neue&family=Cabin:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Burbujas flotantes de fondo -->
+  <div class="bubbles" id="bubbles"></div>
+
+  <div class="card">
+
+    <!-- Estrellas decorativas -->
+    <span class="star s1">★</span>
+    <span class="star s2">★</span>
+    <span class="star s3">★</span>
+    <span class="star s4">★</span>
+    <span class="star s5">✦</span>
+    <span class="star s6">✦</span>
+
+    <!-- Doodles SVG animados -->
+    <svg class="doodle smile" viewBox="0 0 60 60" fill="none">
+      <circle cx="30" cy="30" r="26" stroke="#222" stroke-width="3"/>
+      <circle cx="22" cy="24" r="3" fill="#222"/>
+      <circle cx="38" cy="24" r="3" fill="#222"/>
+      <path d="M20 38 Q30 48 40 38" stroke="#222" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </svg>
+
+    <svg class="doodle lightning" viewBox="0 0 40 70" fill="none">
+      <path d="M28 4 L10 38 L22 38 L12 66 L34 28 L20 28 Z" stroke="#E8531A" stroke-width="3" stroke-linejoin="round" fill="none"/>
+    </svg>
+
+    <svg class="doodle lightning2" viewBox="0 0 40 70" fill="none">
+      <path d="M28 4 L10 38 L22 38 L12 66 L34 28 L20 28 Z" stroke="#3B82F6" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+    </svg>
+
+    <svg class="doodle camera" viewBox="0 0 80 60" fill="none">
+      <rect x="4" y="16" width="72" height="40" rx="8" stroke="#222" stroke-width="3"/>
+      <circle cx="40" cy="36" r="13" stroke="#222" stroke-width="3"/>
+      <circle cx="40" cy="36" r="6" stroke="#222" stroke-width="2"/>
+      <rect x="26" y="6" width="20" height="12" rx="4" stroke="#222" stroke-width="2.5"/>
+      <circle cx="64" cy="24" r="3" fill="#222"/>
+    </svg>
+
+    <!-- Gorrito animado -->
+    <div class="hat">
+      <svg viewBox="0 0 100 120" fill="none">
+        <polygon points="50,5 5,110 95,110" fill="#E8531A" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="28" cy="55" r="7" fill="white" stroke="#222" stroke-width="2"/>
+        <circle cx="50" cy="30" r="6" fill="white" stroke="#222" stroke-width="2"/>
+        <circle cx="68" cy="62" r="8" fill="white" stroke="#222" stroke-width="2"/>
+        <circle cx="38" cy="80" r="5" fill="white" stroke="#222" stroke-width="2"/>
+        <circle cx="62" cy="88" r="6" fill="white" stroke="#222" stroke-width="2"/>
+        <ellipse cx="50" cy="112" rx="46" ry="10" fill="#222"/>
+      </svg>
+    </div>
+
+    <!-- Foto con gafas -->
+    <div class="photo-wrap">
+      <label class="photo-slot" for="photo-upload" title="Click para subir tu foto">
+        <img id="preview" src="" alt="" />
+        <div class="photo-placeholder">
+          <span class="plus">+</span>
+          <span class="photo-hint">Sube tu foto</span>
+        </div>
+        <svg class="glasses" viewBox="0 0 180 60" fill="none">
+          <rect x="4" y="12" width="70" height="38" rx="12" fill="#111" stroke="#111" stroke-width="2"/>
+          <rect x="106" y="12" width="70" height="38" rx="12" fill="#111" stroke="#111" stroke-width="2"/>
+          <path d="M74 28 Q90 22 106 28" stroke="#111" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <line x1="0" y1="28" x2="4" y2="28" stroke="#111" stroke-width="3"/>
+          <line x1="176" y1="28" x2="180" y2="28" stroke="#111" stroke-width="3"/>
+        </svg>
+      </label>
+      <input type="file" id="photo-upload" accept="image/*" />
+    </div>
+
+    <!-- Número 18 con velitas -->
+    <div class="number-row">
+      <span class="candle-wrap">🕯</span>
+      <span class="big-num">
+        <span class="n n1">1</span><span class="n n2">8</span>
+      </span>
+      <span class="star-deco">☆</span>
+    </div>
+
+    <!-- Birthday Party letras recortadas -->
+    <div class="bday-text">
+      <span class="bl b-orange">B</span><span class="bl b-blue">i</span><span class="bl b-red">r</span><span class="bl b-green">t</span><span class="bl b-yellow">h</span><span class="bl b-pink">d</span><span class="bl b-orange">a</span><span class="bl b-blue">y</span>
+      <span class="bl space">&nbsp;</span>
+      <span class="bl b-red">P</span><span class="bl b-green">a</span><span class="bl b-yellow">r</span><span class="bl b-pink">t</span><span class="bl b-orange">y</span>
+    </div>
+
+    <!-- Nombre -->
+    <h1 class="nombre">Joel Colli</h1>
+
+    <!-- Fecha -->
+    <div class="mes">MARZO 2026</div>
+    <div class="fecha-row">
+      <div class="dia-label">SÁBADO</div>
+      <div class="dia-num">29</div>
+      <div class="hora-label">14:00 hs</div>
+    </div>
+
+    <!-- Lugar editable -->
+    <p class="lugar" contenteditable="true">📍 Toca para agregar el lugar</p>
+
+    <!-- Dress code -->
+    <div class="dress-code">
+      <span class="dress-icon">🩱</span>
+      <div class="dress-info">
+        <span class="dress-label">DRESS CODE</span>
+        <span class="dress-value">Pool Party 🌊</span>
+      </div>
+      <span class="dress-icon">🏄</span>
+    </div>
+
+    <!-- Wave divider -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 380 30" preserveAspectRatio="none" fill="none">
+        <path class="wave-path" d="M0 15 Q47.5 0 95 15 Q142.5 30 190 15 Q237.5 0 285 15 Q332.5 30 380 15"
+          stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+
+    <!-- RSVP -->
+    <div class="rsvp-section">
+      <div class="rsvp-title">¿Vas a venir? 🎉</div>
+      <div class="rsvp-subtitle">Confirma antes del 25 de marzo</div>
+
+      <div class="rsvp-buttons">
+        <button class="rsvp-btn yes" id="btn-yes" onclick="confirmRSVP('yes')">¡Sí voy! 🙌</button>
+        <button class="rsvp-btn no"  id="btn-no"  onclick="confirmRSVP('no')">No puedo 😢</button>
+      </div>
+
+      <div class="rsvp-form" id="rsvp-form">
+        <input type="text" id="rsvp-name" placeholder="Tu nombre..." class="rsvp-input"/>
+        <button class="rsvp-send" onclick="sendRSVP()">Enviar ✓</button>
+      </div>
+
+      <div class="rsvp-confirm" id="rsvp-confirm"></div>
+    </div>
+
+  </div>
+
+  <script>
+    /* ---- Foto ---- */
+    const input = document.getElementById('photo-upload');
+    const preview = document.getElementById('preview');
+    const placeholder = document.querySelector('.photo-placeholder');
+    input.addEventListener('change', () => {
+      const file = input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        preview.src = e.target.result;
+        preview.style.display = 'block';
+        placeholder.style.display = 'none';
+      };
+      reader.readAsDataURL(file);
+    });
+
+    /* ---- Lugar editable ---- */
+    const lugar = document.querySelector('.lugar');
+    lugar.addEventListener('focus', () => {
+      if (lugar.textContent.trim() === '📍 Toca para agregar el lugar') lugar.textContent = '';
+    });
+    lugar.addEventListener('blur', () => {
+      if (!lugar.textContent.trim()) lugar.textContent = '📍 Toca para agregar el lugar';
+    });
+
+    /* ---- RSVP + Google Sheets ---- */
+    // 👇 PEGA AQUÍ TU URL DE APPS SCRIPT después de hacer el deploy
+    const SHEET_URL = 'https://script.google.com/macros/s/AKfycbw5tUk_gRiFvvo8zy-7JrIrhtU8MjsRXAt2XwLCekDg6wtyylZx2O6yAyU9uMW3cVY1/exec   ';
+
+    let rsvpChoice = null;
+
+    function confirmRSVP(choice) {
+      rsvpChoice = choice;
+      document.getElementById('btn-yes').classList.toggle('active', choice === 'yes');
+      document.getElementById('btn-no').classList.toggle('active', choice === 'no');
+      const form = document.getElementById('rsvp-form');
+      form.style.display = 'flex';
+      setTimeout(() => form.classList.add('show'), 10);
+      document.getElementById('rsvp-confirm').className = 'rsvp-confirm';
+      document.getElementById('rsvp-confirm').innerHTML = '';
+      document.getElementById('rsvp-name').focus();
+    }
+
+    async function sendRSVP() {
+      const name = document.getElementById('rsvp-name').value.trim();
+      if (!name) {
+        document.getElementById('rsvp-name').classList.add('shake');
+        setTimeout(() => document.getElementById('rsvp-name').classList.remove('shake'), 500);
+        return;
+      }
+
+      const sendBtn = document.querySelector('.rsvp-send');
+      sendBtn.textContent = 'Enviando...';
+      sendBtn.disabled = true;
+
+      const confirm = document.getElementById('rsvp-confirm');
+
+      try {
+        await fetch(SHEET_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            nombre: name,
+            asistencia: rsvpChoice === 'yes' ? '✅ Sí asiste' : '❌ No asiste'
+          })
+        });
+      } catch (e) {
+        // no-cors no lanza error real, siempre continúa
+      }
+
+      document.getElementById('rsvp-form').style.display = 'none';
+
+      if (rsvpChoice === 'yes') {
+        confirm.innerHTML = `🎊 <strong>${name}</strong>, ¡te esperamos con todo! Trae tu traje de baño 🩱`;
+        confirm.className = 'rsvp-confirm yes-msg show';
+        launchConfetti();
+      } else {
+        confirm.innerHTML = `😭 ¡Qué lástima, <strong>${name}</strong>! La próxima es la tuya.`;
+        confirm.className = 'rsvp-confirm no-msg show';
+      }
+
+      sendBtn.textContent = 'Enviar ✓';
+      sendBtn.disabled = false;
+    }
+
+    /* ---- Burbujas de fondo ---- */
+    const bc = document.getElementById('bubbles');
+    for (let i = 0; i < 20; i++) {
+      const b = document.createElement('div');
+      b.className = 'bubble';
+      const size = Math.random() * 28 + 8;
+      b.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}vw;animation-duration:${Math.random()*9+6}s;animation-delay:${Math.random()*10}s;opacity:${(Math.random()*0.25+0.08).toFixed(2)};`;
+      bc.appendChild(b);
+    }
+
+    /* ---- Confetti ---- */
+    function launchConfetti() {
+      const cols = ['#E8531A','#3B82F6','#22c55e','#eab308','#ec4899','#fff'];
+      for (let i = 0; i < 70; i++) {
+        const c = document.createElement('div');
+        c.className = 'conf-piece';
+        const size = Math.random()*10+4;
+        c.style.cssText = `left:${Math.random()*100}%;background:${cols[Math.floor(Math.random()*cols.length)]};width:${size}px;height:${size}px;border-radius:${Math.random()>.5?'50%':'3px'};animation-duration:${(Math.random()*1.2+0.8).toFixed(2)}s;animation-delay:${(Math.random()*0.6).toFixed(2)}s;`;
+        document.body.appendChild(c);
+        setTimeout(() => c.remove(), 2500);
+      }
+    }
+  </script>
+
+</body>
+</html>
